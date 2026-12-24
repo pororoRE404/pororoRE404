@@ -56,6 +56,11 @@ Platform: Centri (free training)
 - Introduction to PowerShell — 100%
 - Blue Team Junior Analyst Pathway Bundle — 100%
 
+## Projects
+
+### [SOC Detection Lab](https://github.com/pororoRE404/Home-Lab)
+Lab belajar SOC L1: Wazuh, Suricata, ClamAV, tcpdump, Wireshark. Berisi arsitektur lab, progress, dan dokumentasi use case.
+
 ## Lab Architecture
 
 ```text
