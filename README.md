@@ -54,8 +54,6 @@ Platform: Centri (free training)
 - Introduction to PowerShell — 100%
 - Blue Team Junior Analyst Pathway Bundle — 100%
 
-![Centri Training](certificates/centri-training.png)
-
 ## Lab Architecture
 
 ```text
