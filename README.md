@@ -58,7 +58,7 @@ Platform: Centri (free training)
 
 ## Projects
 
-### [SOC Detection Lab](https://github.com/pororoRE404/Home-Lab)
+### [Detection Lab](https://github.com/pororoRE404/Home-Lab)
 Lab belajar SOC L1: Wazuh, Suricata, ClamAV, tcpdump, Wireshark. Berisi arsitektur lab, progress, dan dokumentasi use case.
 
 ## Lab Architecture
