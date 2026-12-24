@@ -1,7 +1,7 @@
 # Halo, saya Revan
 <a href="https://www.linkedin.com/in/ahmad-revan-miftahun-najib-880343435/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-Saya sedang membangun portofolio blue team/SOC L1 melalui lab mandiri menggunakan Wazuh, Suricata, ClamAV, tcpdump, dan Wireshark. Lab ini mensimulasikan serangan dari Kali Linux ke Metasploitable, lalu dideteksi dan dianalisis dari sisi defender.
+Saya sedang membangun portofolio blue team/SOC L1 melalui lab mandiri menggunakan Wazuh, Suricata, ClamAV, tcpdump, dan Wireshark. Lab ini mensimulasikan serangan dari Kali Linux ke Metasploitable dan Juice Shop, lalu dideteksi dan dianalisis dari sisi defender.
 
 ## Objective
 
@@ -15,6 +15,7 @@ Saya ingin bekerja sebagai Security Operations Center (SOC) Tier 1 Analyst, deng
 | Network Traffic Monitoring and Attack Detection | SOC Lab Suricata + tcpdump + Wireshark |
 | Malware Detection with Antivirus | SOC Lab ClamAV + Wazuh |
 | Alert Triage and Escalation | SOC Lab Wazuh |
+| Web Application Attack Detection | SOC Lab OWASP Juice Shop |
 | Manual Windows Log Analysis | Event Viewer + Hayabusa Lab |
 
 ## Tools
@@ -26,7 +27,7 @@ Saya ingin bekerja sebagai Security Operations Center (SOC) Tier 1 Analyst, deng
     <img src="https://img.shields.io/badge/-tcpdump-2E8B57?&style=for-the-badge&logoColor=white" />
 </div>
 
-### Endpoint
+### Endpoint / Antivirus
 <div>
     <img src="https://img.shields.io/badge/-ClamAV-005571?&style=for-the-badge&logo=ClamAV&logoColor=white" />
 </div>
@@ -36,10 +37,11 @@ Saya ingin bekerja sebagai Security Operations Center (SOC) Tier 1 Analyst, deng
     <img src="https://img.shields.io/badge/-Wazuh-0088CC?&style=for-the-badge&logo=Wazuh&logoColor=white" />
 </div>
 
-### Attack Simulation
+### Attack Simulation & Targets
 <div>
     <img src="https://img.shields.io/badge/-Kali%20Linux-557C94?&style=for-the-badge&logo=KaliLinux&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Metasploitable-3B4252?&style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Metasploitable-3B4252?&style=for-the-badge" />
+    <img src="https://img.shields.io/badge/-OWASP%20Juice%20Shop-FFA500?&style=for-the-badge" />
 </div>
 
 ## Training Courses
@@ -59,11 +61,12 @@ Platform: Centri (free training)
 ```text
 Kali Linux (attacker)
         │
-        ▼
-Metasploitable (target) ◄── tcpdump + Suricata (IDS)
+        ├──► Metasploitable (network/host target)
         │
-        ▼
-Wazuh Agent → Wazuh Manager (SIEM) → Dashboard
-        │
-        ▼
-Wireshark (PCAP analysis)
+        └──► Ubuntu + OWASP Juice Shop (web app target)
+                    │
+                    ▼
+tcpdump + Suricata (IDS) → Wazuh Manager (SIEM) → Dashboard
+                    │
+                    ▼
+             Wireshark (PCAP analysis)
