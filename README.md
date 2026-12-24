@@ -49,12 +49,10 @@ Platform: Centri (free training)
 - Introduction to Network Analysis — 100%
 - Introduction to OSINT — 100%
 - Introduction to Digital Forensics — 100%
-- Introduction to Dark Web Operations — 100%
 - Introduction to Threat Hunting — 100%
 - Introduction to Vulnerability Management — 100%
 - Introduction to PowerShell — 100%
 - Blue Team Junior Analyst Pathway Bundle — 100%
-- Blue Team Level 1 Demo — 27% (in progress)
 
 ![Centri Training](certificates/centri-training.png)
 
