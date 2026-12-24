@@ -1,5 +1,5 @@
 # Halo, saya Revan
-<a href="https://linkedin.com/in/usernamekamu"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/ahmad-revan-miftahun-najib-880343435/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 Saya sedang membangun portofolio blue team/SOC L1 melalui lab mandiri menggunakan Wazuh, Suricata, ClamAV, tcpdump, dan Wireshark. Lab ini mensimulasikan serangan dari Kali Linux ke Metasploitable, lalu dideteksi dan dianalisis dari sisi defender.
 
